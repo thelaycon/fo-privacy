@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Delete Your Data | fo!</title>
+    <style>
+      :root {
+        --ivory: #fbf8f5;
+        --paper: #fffefd;
+        --rose: #c96f86;
+        --rose-deep: #a9516b;
+        --peach: #d69a83;
+        --ink: #302522;
+        --muted: #6f625d;
+        --line: #eadfda;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        padding: 40px 20px 64px;
+        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(700px 420px at 12% -8%, #f8eceb 0%, transparent 62%),
+          radial-gradient(620px 380px at 100% 110%, #f9efe9 0%, transparent 60%),
+          var(--ivory);
+        line-height: 1.7;
+      }
+
+      .page {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 30px;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 30px;
+        letter-spacing: -0.04em;
+        color: var(--ink);
+        text-decoration: none;
+      }
+
+      .brand-dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background: var(--rose);
+      }
+
+      .eyebrow {
+        margin: 0 0 8px;
+        color: var(--rose-deep);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(34px, 7vw, 52px);
+        line-height: 1.08;
+        letter-spacing: -0.03em;
+      }
+
+      .meta {
+        margin: 0 0 30px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .card {
+        padding: clamp(22px, 5vw, 38px);
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        background: rgba(255, 254, 253, 0.82);
+        box-shadow: 0 18px 50px rgba(48, 37, 34, 0.06);
+        backdrop-filter: blur(8px);
+      }
+
+      h2 {
+        margin: 32px 0 8px;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 22px;
+        line-height: 1.25;
+        letter-spacing: -0.01em;
+      }
+
+      h2:first-child {
+        margin-top: 0;
+      }
+
+      h3 {
+        margin: 24px 0 6px;
+        font-size: 16px;
+        line-height: 1.3;
+      }
+
+      p,
+      li {
+        color: #453a36;
+        font-size: 15.5px;
+      }
+
+      ol,
+      ul {
+        margin: 8px 0 0;
+        padding-left: 22px;
+      }
+
+      li {
+        margin: 8px 0;
+      }
+
+      strong {
+        color: var(--ink);
+      }
+
+      a {
+        color: var(--rose-deep);
+        text-underline-offset: 3px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin: 20px 0 4px;
+        padding: 13px 20px;
+        border-radius: 999px;
+        background: var(--rose);
+        color: #fffefd;
+        font-size: 15px;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .note {
+        margin-top: 26px;
+        padding: 16px 18px;
+        border: 1px solid #f0d9d4;
+        border-radius: 16px;
+        background: #fcf0ed;
+        color: #5d4842;
+        font-size: 14px;
+      }
+
+      .table-wrap {
+        margin-top: 10px;
+        overflow-x: auto;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14.5px;
+      }
+
+      th,
+      td {
+        padding: 11px 12px;
+        border-bottom: 1px solid var(--line);
+        text-align: left;
+        vertical-align: top;
+      }
+
+      th {
+        color: var(--ink);
+        font-size: 12px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      td {
+        color: #453a36;
+      }
+
+      footer {
+        margin-top: 26px;
+        color: var(--muted);
+        font-size: 13px;
+        text-align: center;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --ivory: #141317;
+          --paper: #1d1b21;
+          --rose: #d48aa0;
+          --rose-deep: #e0a4b6;
+          --peach: #d69a83;
+          --ink: #f4efea;
+          --muted: #b9afb5;
+          --line: #332e38;
+        }
+
+        body {
+          background:
+            radial-gradient(700px 420px at 12% -8%, #2a2129 0%, transparent 62%),
+            radial-gradient(620px 380px at 100% 110%, #2b231d 0%, transparent 60%),
+            var(--ivory);
+        }
+
+        .card {
+          background: rgba(29, 27, 33, 0.82);
+          box-shadow: 0 18px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        p,
+        li,
+        td {
+          color: #d8d0d5;
+        }
+
+        .note {
+          border-color: #4a3038;
+          background: #2b2025;
+          color: #e0d3d6;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <a class="brand" href="https://thelaycon.github.io/fo-privacy/">
+        <span class="brand-dot"></span>
+        fo!
+      </a>
+
+      <p class="eyebrow">Your data, your choice</p>
+      <h1>Delete Your Data</h1>
+      <p class="meta">App: fo! by Hyrumi Labs | Last updated: December 3, 2026</p>
+
+      <article class="card">
+        <h2>Delete local data in the app</h2>
+        <p>fo! does not require an account. Most data lives only on your device, so you can delete it directly:</p>
+        <ol>
+          <li>Open the fo! app.</li>
+          <li>Go to <strong>Settings</strong>.</li>
+          <li>Open <strong>Privacy &amp; Security</strong>.</li>
+          <li>Tap <strong>Erase all local data &amp; encryption keys</strong>.</li>
+          <li>Confirm by tapping <strong>Erase everything</strong>.</li>
+        </ol>
+        <p>
+          You can also delete individual journal entries inside the app, or uninstall fo! to
+          remove its local app data from your device.
+        </p>
+
+        <h2>Request deletion of synced data</h2>
+        <p>
+          Online syncing is optional and off by default. If you enabled syncing and want the
+          synced copy of your data deleted, email us:
+        </p>
+        <a
+          class="button"
+          href="mailto:thebalogunoloruntobi@gmail.com?subject=fo%21%20data%20deletion%20request"
+        >
+          Request data deletion
+        </a>
+        <p>
+          Use the subject <strong>fo! data deletion request</strong>. Include the email address
+          or sync identifier associated with your synced data. We may ask you to verify that
+          you control the identifier before deleting anything.
+        </p>
+
+        <h2>What we delete</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Data type</th>
+                <th>What happens</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Journal entries, drafts, and pinned articles</td>
+                <td>Deleted from your device immediately when you erase local data.</td>
+              </tr>
+              <tr>
+                <td>Goals, tasks, and reminders</td>
+                <td>Deleted from your device immediately when you erase local data.</td>
+              </tr>
+              <tr>
+                <td>Private Vault entries and encryption keys</td>
+                <td>Deleted when you erase all local data and encryption keys.</td>
+              </tr>
+              <tr>
+                <td>Preferences, settings, and nickname</td>
+                <td>Deleted when you erase local data or uninstall the app.</td>
+              </tr>
+              <tr>
+                <td>Synced copies of your content, if syncing was enabled</td>
+                <td>Deleted after we verify and process your deletion request.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>What we keep</h2>
+        <ul>
+          <li>
+            <strong>No account data:</strong> fo! does not use fo! accounts, so there is no
+            account profile for us to keep.
+          </li>
+          <li>
+            <strong>Temporary backups:</strong> encrypted backup copies of synced data may
+            remain for up to 30 days before they expire.
+          </li>
+          <li>
+            <strong>Data outside fo!:</strong> reminders saved to your device calendar, or
+            content you exported, shared, copied, or printed, are outside fo!. Delete those
+            copies in the calendar app, file manager, or destination service you used.
+          </li>
+          <li>
+            <strong>Legal records:</strong> we may keep limited records if required by law.
+          </li>
+        </ul>
+
+        <h2>Retention period</h2>
+        <p>
+          Local data is deleted immediately when you erase it in the app or uninstall fo!.
+          Synced data is deleted within 30 days after we verify your request. Temporary
+          encrypted backups are kept for no longer than 30 days.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          For deletion help, email
+          <a href="mailto:thebalogunoloruntobi@gmail.com">thebalogunoloruntobi@gmail.com</a>.
+          Read our <a href="https://thelaycon.github.io/fo-privacy/">privacy policy</a>.
+        </p>
+
+        <div class="note">
+          Local journaling data is deleted on your device right away. Synced data, if you
+          enabled syncing, is deleted after a verified request.
+        </div>
+      </article>
+
+      <footer>fo! by Hyrumi Labs. Your data, your choice.</footer>
+    </main>
+  </body>
+</html>
