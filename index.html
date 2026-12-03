@@ -194,17 +194,22 @@
       <article class="card">
         <h2>Overview</h2>
         <p>
-          fo! is a local-first journaling app made by Hyrumi Labs. It is designed so your
-          journal, goals, reminders, and private vault stay on your device. fo! does not
-          require an account, does not sync your content to a server, and does not include
-          advertising, analytics, or third-party tracking.
+          fo! is a local-first journaling app made by Hyrumi Labs. By default, your journal,
+          goals, reminders, and private vault stay on your device. fo! does not require an
+          account and does not include advertising, analytics, or third-party tracking.
+          Online syncing is optional and only happens if you choose to enable it.
         </p>
 
         <h2>Information we collect</h2>
         <p>
-          We do not collect personal information on our servers. The content you create,
-          including journal entries, drafts, goals, tasks, reminders, preferences, and pinned
-          articles, is stored locally on your device.
+          By default, we do not collect personal information on our servers. The content you
+          create, including journal entries, drafts, goals, tasks, reminders, preferences, and
+          pinned articles, is stored locally on your device.
+        </p>
+        <p>
+          If you choose to enable optional online syncing, your content is sent to and stored
+          by the sync service used by fo! so it can be available across your devices. You can
+          turn syncing off at any time.
         </p>
         <p>
           If you set a PIN or enable biometric unlock, those credentials are handled by your
@@ -214,11 +219,30 @@
 
         <h2>How your data is stored</h2>
         <ul>
-          <li>Your journal content is stored locally on your device.</li>
+          <li>Your journal content is stored locally on your device by default.</li>
           <li>Local vault data is encrypted at rest using keys managed on your device.</li>
           <li>Private Vault entries are stored separately and require authentication to open.</li>
-          <li>We do not have access to your entries and cannot recover them for you.</li>
+          <li>
+            If you enable online syncing, your content is encrypted in transit and stored with
+            the sync service used by fo!.
+          </li>
+          <li>
+            If you do not enable online syncing, we do not have access to your entries and
+            cannot recover them for you.
+          </li>
         </ul>
+
+        <h2>Optional online syncing</h2>
+        <p>
+          Online syncing is off by default. You can opt in if you want your content available
+          across your devices. When syncing is enabled, your content is transmitted over an
+          encrypted connection and stored with the sync service used by fo! so it can be
+          restored on another device. You can disable syncing at any time.
+        </p>
+        <p>
+          If you want synced data deleted, you can delete it in the app, disable syncing, or
+          contact us using the email address below.
+        </p>
 
         <h2>Device permissions</h2>
         <p>fo! asks for permissions only when a feature needs them:</p>
@@ -243,16 +267,18 @@
         <h2>Sharing and third parties</h2>
         <p>
           fo! does not sell, rent, or share your personal information. There are no
-          third-party analytics, advertising SDKs, or cloud sync providers in the app. If you
+          third-party analytics or advertising SDKs. If you enable optional online syncing,
+          your content is stored with the sync service used by fo! as described above. If you
           use your device's share sheet or export tools, you choose where that content goes.
         </p>
 
         <h2>Data retention and deletion</h2>
         <p>
-          Your content remains on your device until you delete it. You can delete individual
-          entries in the app, erase all local data from Settings, or uninstall the app to
-          remove its local data. Because we do not store your content, we cannot delete
-          content on your behalf.
+          Your local content remains on your device until you delete it. You can delete
+          individual entries in the app, erase all local data from Settings, or uninstall the
+          app to remove its local data. Because we do not store local content, we cannot delete
+          it on your behalf. If online syncing is enabled, synced data remains until you
+          delete it in the app, disable syncing, or ask us to delete it.
         </p>
 
         <h2>Children's privacy</h2>
@@ -264,8 +290,9 @@
         <h2>Security</h2>
         <p>
           We use on-device encryption and platform security features to help protect your
-          data. No method of storage is completely secure, so please protect your device and
-          keep your PIN private.
+          data. When optional online syncing is enabled, your content is sent over an
+          encrypted connection. No method of storage is completely secure, so please protect
+          your device and keep your PIN private.
         </p>
 
         <h2>Changes to this policy</h2>
@@ -281,8 +308,8 @@
         </p>
 
         <div class="note">
-          fo! stores your writing on your device. There is no account, no cloud sync, and no
-          tracking. Your words belong to you.
+          By default, fo! stores your writing on your device. Online syncing is optional,
+          there is no tracking, and your words belong to you.
         </div>
       </article>
 
